@@ -1,0 +1,6 @@
+﻿.env
+.env.*
+.branches
+.temp
+*.log
+supabase/.temp/
